@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Controllers;
+
+class Chat extends BaseController
+{
+    public function index()
+    {
+        $data = ['title' => 'Bidan AI - SI CUBIT'];
+        return view('chat/index', $data);
+    }
+}
